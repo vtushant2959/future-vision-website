@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="icon" type="image/png" href="logo.png" />
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Future Vision Gaming Zone</title>
+    <meta
+      name="description"
+      content="Future Vision Gaming Zone — PS5, Xbox, Meta Quest VR, Racing Simulators, PC builds & accessories in Agra. Book sessions, events and custom setups."
+    />
+    <meta
+      name="keywords"
+      content="gaming zone agra, ps5 agra, vr gaming agra, xbox agra, racing simulator, custom pc builds"
+    />
+    <meta name="author" content="Future Vision Gaming Zone" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Future Vision Gaming Zone — Agra" />
+    <meta
+      property="og:description"
+      content="PS5, Xbox, Meta Quest VR, Racing Simulators & pro PC builds. Book your session now."
+    />
+    <meta property="og:image" content="logo.png" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Fonts & Icons -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Quantico:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- JSON-LD LocalBusiness for SEO -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Future Vision Gaming Zone",
+        "image": "https://your-domain.com/logo.png",
+        "telephone": "+917055008186",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Shop no. 5, Block 34, Sanjay Place",
+          "addressLocality": "Agra",
+          "addressRegion": "Uttar Pradesh",
+          "postalCode": "282002",
+          "addressCountry": "IN"
+        },
+        "url": "https://your-domain.com",
+        "priceRange": "₹",
+        "openingHours": "Mo,Tu,We,Th,Fr,Sa,Su 10:00-22:00"
+      }
+    </script>
+  </head>
+  <body>
+    <!-- particles background -->
+    <div id="particles-js" aria-hidden="true"></div>
+
+    <!-- custom cursor (JS will control) -->
+    <div id="cursor" aria-hidden="true"><span id="cursor-tail"></span></div>
+
+    <!-- loader -->
+    <div id="loader" role="status" aria-live="polite">
+      <div class="loader-ring">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+      <p class="loading-text">Loading Future Vision...</p>
+    </div>
+
+    <!-- Header -->
+    <header id="header" role="banner">
+      <nav
+        class="navbar container"
+        role="navigation"
+        aria-label="Main Navigation"
+      >
+        <a class="logo" href="/" aria-label="Future Vision Home"
+          ><img src="logo.png" alt="Future Vision logo"
+        /></a>
+
+        <ul class="nav-links" role="menubar">
+          <li role="none"><a role="menuitem" href="#hero">Home</a></li>
+          <li role="none"><a role="menuitem" href="#about">About</a></li>
+          <li role="none"><a role="menuitem" href="#experiences">Games</a></li>
+          <li role="none">
+            <a role="menuitem" href="#accessories">Accessories</a>
+          </li>
+          <li role="none"><a role="menuitem" href="#gallery">Gallery</a></li>
+          <li role="none"><a role="menuitem" href="#pricing">Pricing</a></li>
+          <li role="none">
+            <a role="menuitem" href="#testimonials">Reviews</a>
+          </li>
+          <li role="none"><a role="menuitem" href="#contact">Contact</a></li>
+        </ul>
+
+        
+      </nav>
+    </header>
+
+    <!-- floating Book Now CTA -->
+
+    <!-- Hero -->
+    <main>
+      <section
+        id="hero"
+        class="hero"
+        data-sect="hero"
+        tabindex="-1"
+        aria-labelledby="hero-heading"
+      >
+        <!-- rotating neon rings behind hero -->
+        <div class="hero-rings" aria-hidden="true">
+          <div class="ring ring-a"></div>
+          <div class="ring ring-b"></div>
+          <div class="ring ring-c"></div>
+        </div>
+
+        <div class="hero-content container" data-aos="fade-up">
+          <h1 id="hero-heading" class="gradient-heading">
+            Future Vision – The Ultimate Gaming Zone
+          </h1>
+          <p class="lead">
+            Enter immersive virtual worlds, elite setups & futuristic
+            experiences in Agra.
+          </p>
+
+          <div class="cta-buttons" role="group" aria-label="Call to actions">
+            <a href="#contact"
+              ><button class="btn primary" id="book-cta">
+                Book Your Session
+              </button></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section
+        id="about"
+        class="about section-glow"
+        data-aos="fade-right"
+        aria-labelledby="about-title"
+      >
+        <div class="container about-wrapper">
+          <div class="about-content">
+            <h2 id="about-title" class="gradient-heading">About Us</h2>
+            <p>
+              Future Vision brings next-gen gaming under one roof — VR, PS5,
+              Xbox, racing sims, custom PC builds & more.
+            </p>
+            <p>
+              We’re gamers at heart, delivering premium setups and unforgettable
+              experiences.
+            </p>
+          </div>
+
+          <div class="about-image">
+            <img
+              loading="lazy"
+              src="fv-gallery-6.svg"
+              alt="Gaming Zone Interior"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Experiences -->
+      <section
+        id="experiences"
+        class="experiences section-glow"
+        data-aos="fade-up"
+        aria-labelledby="games-title"
+      >
+        <div class="container">
+          <h2 id="games-title" class="gradient-heading">Games You Can Play</h2>
+
+          <div class="cards">
+            <article
+              class="card tilt"
+              data-aos="zoom-in"
+              tabindex="0"
+              aria-label="Xbox card"
+            >
+              <i class="fas fa-gamepad"></i>
+              <h3>XBOX</h3>
+              <p>Next-gen action & adventure gaming.</p>
+            </article>
+
+            <article
+              class="card tilt"
+              data-aos="zoom-in"
+              data-aos-delay="100"
+              tabindex="0"
+              aria-label="PS5 card"
+            >
+              <i class="fab fa-playstation"></i>
+              <h3>PS5</h3>
+              <p>4K gaming with ultra-fast performance.</p>
+            </article>
+
+            <article
+              class="card tilt"
+              data-aos="zoom-in"
+              data-aos-delay="200"
+              tabindex="0"
+              aria-label="VR card"
+            >
+              <i class="fas fa-vr-cardboard"></i>
+              <h3>Meta Quest VR</h3>
+              <p>Step into a whole new virtual universe.</p>
+            </article>
+
+            <article
+              class="card tilt"
+              data-aos="zoom-in"
+              data-aos-delay="300"
+              tabindex="0"
+              aria-label="Meta Bat card"
+            >
+              <i class="fas fa-bolt"></i>
+              <h3>Meta Bat</h3>
+              <p>Workout + entertainment rolled together.</p>
+            </article>
+
+            <article
+              class="card tilt"
+              data-aos="zoom-in"
+              data-aos-delay="400"
+              tabindex="0"
+              aria-label="PC gaming card"
+            >
+              <i class="fas fa-desktop"></i>
+              <h3>PC Gaming</h3>
+              <p>High-end builds for competitive play.</p>
+            </article>
+
+            <article
+              class="card tilt"
+              data-aos="zoom-in"
+              data-aos-delay="500"
+              tabindex="0"
+              aria-label="Racing simulator card"
+            >
+              <i class="fa fa-car"></i>
+              <h3>Racing Sim</h3>
+              <p>Realistic rigs, force feedback & adrenaline.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Games available now -->
+      <section
+        id="game"
+        class="gallery section-glow"
+        data-aos="fade-up"
+        aria-labelledby="gallery-title"
+      >
+        <div class="container">
+          <h2 id="game-available" class="gradient-heading">
+            Games available now
+          </h2>
+
+          <div class="games-slider">
+            <!-- Navigation Arrows -->
+            <button class="nav-btn prev">&#10094;</button>
+            <button class="nav-btn next">&#10095;</button>
+
+            <div class="slide-track">
+              <img src="game-1.svg" alt="Gaming Setup" />
+              <img src="game-2.svg" alt="VR Experience" />
+              <img src="game-3.svg" alt="Steering Rig" />
+              <img src="game-4.svg" alt="PS5 Zone" />
+              <img src="game-5.svg" alt="Xbox Area" />
+              <img src="game-6.svg" alt="Gaming Room" />
+              <img src="game-7.svg" alt="VR Experience" />
+              <img src="game-8.svg" alt="Steering Rig" />
+              <img src="game-9.svg" alt="PS5 Zone" />
+              <img src="game-10.svg" alt="Xbox Area" />
+              <img src="game-11.svg" alt="Gaming Room" />
+              <img src="game-12.svg" alt="Gaming Room" />
+              <img src="game-13.svg" alt="Gaming Room" />
+              <img src="game-14.svg" alt="Gaming Room" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Accessories -->
+      <section
+        id="accessories"
+        class="accessories section-glow"
+        data-aos="fade-up"
+        aria-labelledby="acc-title"
+      >
+        <div class="container">
+          <h2 id="acc-title" class="gradient-heading">
+            Accessories & Services
+          </h2>
+          <div class="features">
+            <div class="feature" data-aos="flip-left">
+              <h3>Custom PC Builds</h3>
+              <p>Tailored rigs for pro-level gaming.</p>
+            </div>
+            <div class="feature" data-aos="flip-left" data-aos-delay="100">
+              <h3>Gaming Gear</h3>
+              <p>Keyboards, controllers, headsets & more.</p>
+            </div>
+            <div class="feature" data-aos="flip-left" data-aos-delay="200">
+              <h3>Console Upgrades</h3>
+              <p>Mods & accessories for all consoles.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section
+        id="gallery"
+        class="gallery section-glow"
+        data-aos="fade-up"
+        aria-labelledby="gallery-title"
+      >
+        <div class="container">
+          <h2 id="gallery-title" class="gradient-heading">Gallery</h2>
+          <div class="gallery-grid">
+            <img loading="lazy" src="fv-gallery-5.svg" alt="Gaming Setup" />
+            <img loading="lazy" src="fv-gallery-6.svg" alt="VR Experience" />
+            <img loading="lazy" src="fv-gallery-4.svg" alt="Steering Rig" />
+            <img loading="lazy" src="fv-gallery-3.svg" alt="PS5 Zone" />
+            <img loading="lazy" src="fv-gallery-8.svg" alt="Xbox Area" />
+            <img loading="lazy" src="fv-gallery-1.svg" alt="Gaming Room" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing -->
+      <section
+        id="pricing"
+        class="pricing section-glow"
+        data-aos="fade-up"
+        aria-labelledby="pricing-title"
+      >
+        <div class="container">
+          <h2 id="pricing-title" class="gradient-heading">Pricing</h2>
+          <div class="pricing-cards">
+            <div class="pricing-card" data-aos="fade-up">
+              <h3>XBOX</h3>
+              <p class="price">₹100 / hour</p>
+              <ul class="features-list">
+                <li>Access to consoles</li>
+                <li>Attendant support</li>
+              </ul>
+            </div>
+
+            <div class="pricing-card" data-aos="fade-up">
+              <h3>PC games</h3>
+              <p class="price">₹200 / hour</p>
+              <ul class="features-list">
+                <li>Access to consoles</li>
+                <li>Attendant support</li>
+              </ul>
+            </div>
+            <div class="pricing-card" data-aos="fade-up" data-aos-delay="100">
+              <h3>PS5</h3>
+              <p class="price">₹200 / hour</p>
+              <ul class="features-list">
+                <li>Access to console</li>
+                <li>Snacks included</li>
+              </ul>
+            </div>
+            <div class="pricing-card" data-aos="fade-up" data-aos-delay="200">
+              <h3>Meta Quest VR</h3>
+              <p class="price">₹200 / hour</p>
+              <ul class="features-list">
+                <li>All VR games</li>
+                <li>Attendant support</li>
+              </ul>
+            </div>
+            <div class="pricing-card" data-aos="fade-up">
+              <h3>Meta Bat</h3>
+              <p class="price">₹250 / hour</p>
+              <ul class="features-list">
+                <li>Access to consoles</li>
+                <li>Attendant support</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section
+        id="testimonials"
+        class="testimonials section-glow"
+        data-aos="fade-up"
+        aria-labelledby="testi-title"
+      >
+        <div class="container">
+          <h2 id="testi-title" class="gradient-heading">Testimonials</h2>
+
+          <!-- Video Testimonials -->
+          <div class="testimonial-row video-testimonials">
+            <div class="testimonial-card video-card" data-aos="fade-up">
+              <video controls playsinline muted>
+                <source src="review 2.mp4" type="video/mp4" />
+              </video>
+              <cite>- Vivek</cite>
+            </div>
+            <div
+              class="testimonial-card video-card"
+              data-aos="fade-up"
+              data-aos-delay="150"
+            >
+              <video controls playsinline muted>
+                <source src="review.mp4" type="video/mp4" />
+              </video>
+              <cite>- Priya</cite>
+            </div>
+          </div>
+
+          <!-- Text Testimonials -->
+          <div class="testimonial-row">
+            <div class="testimonial-card" data-aos="fade-up">
+              <p>"Insane VR room. I felt like I was in another universe."</p>
+              <cite>- Rohan</cite>
+            </div>
+            <div
+              class="testimonial-card"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <p>"Racing sim made me feel like F1."</p>
+              <cite>- Aditi</cite>
+            </div>
+            <div
+              class="testimonial-card"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <p>"Best setups I've tried!"</p>
+              <cite>- Karan</cite>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section
+        id="contact"
+        class="contact section-glow"
+        data-aos="fade-up"
+        aria-labelledby="contact-title"
+      >
+        <div class="container">
+          <h2 id="contact-title" class="gradient-heading">Contact Us</h2>
+          <div class="contact-info">
+            <div class="contact-details" data-aos="fade-right">
+              <p>
+                <i class="fas fa-phone" aria-hidden="true"></i>
+                <a href="tel:+917055008186">+91 70550 08186</a>
+              </p>
+              <p>
+                <i class="fas fa-map-marker-alt" aria-hidden="true"></i> Shop
+                no. 5, Block 34, Sanjay Place, Agra, UP – 282002
+              </p>
+              <a
+                class="directions-btn"
+                href="https://www.google.com/maps/dir/?api=1&destination=Future+Vision+Gaming+Zone+Agra"
+                target="_blank"
+                rel="noopener"
+                >Get Directions</a
+              >
+            </div>
+
+            <div class="map" data-aos="fade-left">
+              <iframe
+                loading="lazy"
+                src="https://www.google.com/maps/embed?pb=!1m18..."
+                title="Future Vision location"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="social-media" aria-label="social links">
+            <a
+              class="social-icon"
+              href="https://www.facebook.com/FutureVisionGamingZone"
+              target="_blank"
+              rel="noopener"
+              aria-label="Facebook"
+              ><i class="fab fa-facebook"></i
+            ></a>
+            <a
+              class="social-icon"
+              href="https://www.instagram.com/future_vision_gaming_zone"
+              target="_blank"
+              rel="noopener"
+              aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a
+              class="social-icon"
+              href="https://www.youtube.com/@FutureVisionGamingZone"
+              target="_blank"
+              rel="noopener"
+              aria-label="YouTube"
+              ><i class="fab fa-youtube"></i
+            ></a>
+            <a
+              class="social-icon"
+              href="#"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <p>&copy; 2025 Future Vision. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Scripts (CDNs) -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Small base64 hover sound (very tiny 'ping') -->
+    <audio
+      id="hover-sound"
+      src="data:audio/mp3;base64,//uQZAAAAAAAAAAAAAAAAAAAA..."
+    ></audio>
+
+    <!-- Main JS -->
+    <script src="script.js" defer></script>
+    <script>
+let track = document.querySelector(".slide-track");
+let next = document.querySelector(".next");
+let prev = document.querySelector(".prev");
+
+let index = 0;
+const slideWidth = 290; // width + gap approx.
+
+function updateSlider() {
+  track.style.transform = `translateX(${-index * slideWidth}px)`;
+}
+
+next.addEventListener("click", () => {
+  if (index < track.children.length - 1) index++;
+  updateSlider();
+});
+
+prev.addEventListener("click", () => {
+  if (index > 0) index--;
+  updateSlider();
+});
+
+// Auto-play
+setInterval(() => {
+  index = (index + 1) % track.children.length;
+  updateSlider();
+}, 3200);
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+<script>
+const track = document.querySelector(".slide-track");
+let images = Array.from(track.children);
+let current = 0;
+
+function gsapSlide() {
+    gsap.to(track, {
+        x: -current * 300,
+        duration: 1.2,
+        ease: "power3.inOut"
+    });
+
+    current = (current + 1) % images.length;
+}
+
+setInterval(gsapSlide, 3200);
+</script>
+
+  </body>
+</html>
